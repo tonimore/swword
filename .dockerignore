@@ -1,0 +1,6 @@
+.git
+.tmp
+*.log
+*.stdout.log
+dist
+build
